@@ -1,0 +1,51 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+.sln.VC.db
+.sln.VC.db-shm
+.sln.VC.db-wal
+
+# Build artifacts
+*.obj
+*.lib
+*.exe
+*.exp
+*.ilk
+*.pdb
+*.idb
+
+# User-specific files
+*.vcxproj.user
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.sln.VC.db
+*.sln.VC.db-shm
+*.sln.VC.db-wal
+
+# Visual Studio cache/options
+.vs/
+
+# C++ object files
+*.o
+*.a
+*.so
+*.dylib
+
+# Executable files
+*.exe
+*.out
+*.app
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
